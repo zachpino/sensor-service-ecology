@@ -58,7 +58,7 @@ def step():
 		
 		# generate a random number
 		departFlip = random.uniform(0, 1)			
-		# use station departiure probability to determine if a bike left the station this simulation step
+		# use station departure probability to determine if a bike left the station this simulation step
 		if departFlip < stations[i]["out"] :
 			#run bikeDepart function on current station 
 			bikeDepart(stations[i])
